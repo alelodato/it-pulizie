@@ -26,9 +26,9 @@ const WHATSAPP_URL =
 const EMAIL = 'itpulizie.info@gmail.com'
 
 const PAGE_URL = 'https://www.itpulizie.it/pulizie-condominiali-roma-sud'
-const PAGE_TITLE = 'Pulizie Condominiali a Roma Sud | I.T. Pulizie'
+const PAGE_TITLE = 'Pulizie Condominiali a Roma Sud e dintorni | I.T. Pulizie'
 const PAGE_DESCRIPTION =
-  'Pulizie condominiali programmate a Roma Sud: EUR, Laurentina, Torrino, Mostacciano, Spinaceto e quartieri vicini. Personale fisso, referente diretto, canone mensile chiaro. Sopralluogo gratuito.'
+  'Pulizie condominiali programmate a Roma Sud e nei quartieri limitrofi. Personale fisso, referente diretto, canone mensile chiaro. Sopralluogo gratuito.'
 
 export const metadata = {
   title: { absolute: PAGE_TITLE },
@@ -112,7 +112,7 @@ export default function PulizieCondominialiRomaSud() {
           <div className="fade-up min-w-0">
             <p className={labelClass}>Pulizie condominiali programmate</p>
             <h1 className="font-heading text-blu leading-[1.1] mb-5" style={{ fontSize: 'clamp(2rem, 5vw, 3.6rem)' }}>
-              Pulizie Condominiali a <span className="text-celeste">Roma Sud</span>.
+              Pulizie Condominiali a <span className="text-celeste">Roma Sud</span> e dintorni.
             </h1>
             <p className="font-body text-[#44596e] text-base sm:text-lg leading-relaxed max-w-xl mb-3">
               Servizi programmati con personale fisso, referente diretto e un piano costruito sulle esigenze del tuo condominio.
