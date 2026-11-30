@@ -19,19 +19,6 @@ import TrackedLink from '@/components/landing/TrackedLink'
 import LinkClickTracker from '@/components/landing/LinkClickTracker'
 import SopralluogoForm from '@/components/landing/SopralluogoForm'
 
-const ZONE_SERVITE = [
-  'EUR',
-  'Laurentina',
-  'Torrino',
-  'Mostacciano',
-  'Spinaceto',
-  'Cecchignola',
-  'Vigna Murata',
-  'Fonte Meravigliosa',
-  "Tor de' Cenci",
-  'Trigoria',
-]
-
 const PHONE_MAIN = { label: '+39 333 7382823', href: 'tel:+393337382823' }
 const PHONE_ALT = { label: '+39 338 1569737', href: 'tel:+393381569737' }
 const WHATSAPP_URL =
@@ -131,7 +118,7 @@ export default function PulizieCondominialiRomaSud() {
               Servizi programmati con personale fisso, referente diretto e un piano costruito sulle esigenze del tuo condominio.
             </p>
             <p className="font-body font-semibold text-blu text-base leading-relaxed max-w-xl mb-8">
-              EUR, Laurentina, Torrino, Mostacciano e quartieri vicini.
+              Operiamo a Roma Sud e nei quartieri limitrofi.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 mb-8">
@@ -168,11 +155,10 @@ export default function PulizieCondominialiRomaSud() {
                 <MapPin size={16} aria-hidden="true" />
                 Zone servite
               </span>
-              {ZONE_SERVITE.map((z) => (
-                <span key={z} className="font-body text-sm text-blu bg-white rounded-full px-3 py-1 border border-celeste-light/70">
-                  {z}
-                </span>
-              ))}
+              <p className="font-body text-sm text-blu leading-relaxed">
+                Roma Sud e quartieri limitrofi, tra cui EUR, Laurentina, Torrino, Mostacciano, Spinaceto e Tor de&apos; Cenci.
+                Non vedi la tua zona? Scrivici: valutiamo ogni condominio.
+              </p>
             </div>
           </div>
 
@@ -361,7 +347,7 @@ export default function PulizieCondominialiRomaSud() {
               <strong className={contactLabelClass}>Sede</strong>
               <span className="font-body text-blu block">Via Sofia, 10 – Pomezia (RM)</span>
               <span className="font-body text-sm text-[#5a6e82] block mt-1">
-                Operiamo in tutta Roma Sud.
+                Operiamo a Roma Sud e nei quartieri vicini.
               </span>
             </div>
           </div>
