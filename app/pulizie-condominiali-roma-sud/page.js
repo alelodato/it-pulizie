@@ -186,6 +186,22 @@ export default function PulizieCondominialiRomaSud() {
         <h2 className={`${h2Class} mb-12 max-w-2xl`} style={h2Style}>
           Persone che conosci, un servizio senza sorprese.
         </h2>
+        <figure className="w-full max-w-[520px] mb-12">
+          <div className="rounded-[20px] overflow-hidden border border-celeste-light/70 shadow-[0_16px_48px_rgba(26,63,111,0.16)]">
+            <Image
+              src="/ivan-tiziano.webp"
+              alt="Tiziano e Ivan, i titolari di I.T. Pulizie"
+              width={2670}
+              height={3998}
+              loading="lazy"
+              sizes="(min-width: 640px) 520px, calc(100vw - 40px)"
+              className="w-full h-auto"
+            />
+          </div>
+          <figcaption className="font-body text-sm text-[#5a6e82] mt-3">
+            Tiziano e Ivan, titolari di I.T. Pulizie
+          </figcaption>
+        </figure>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 lg:gap-6">
           {VANTAGGI.map(({ Icon, titolo, desc }) => (
             <div
