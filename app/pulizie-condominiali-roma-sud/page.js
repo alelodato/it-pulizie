@@ -276,97 +276,99 @@ export default function PulizieCondominialiRomaSud() {
         className="scroll-mt-4"
         style={{ background: 'linear-gradient(160deg, #cdebf5 0%, #e4f4fa 100%)' }}
       >
-        <div className="max-w-6xl mx-auto px-5 sm:px-6 py-20 lg:py-24 grid grid-cols-1 lg:grid-cols-[0.85fr_1.15fr] gap-10 lg:gap-14 items-start">
-          <div className="min-w-0">
-            <p className={labelClass}>Sopralluogo gratuito</p>
-            <h2 className={`${h2Class} mb-5`} style={h2Style}>
-              Richiedi una valutazione per il tuo condominio.
-            </h2>
-            <p className="font-body text-[#44596e] leading-relaxed mb-6">
-              Sei amministratore, consigliere o condomino? Lasciaci i tuoi dati: organizziamo un sopralluogo senza impegno e ti prepariamo un preventivo chiaro, pronto da presentare in assemblea.
-            </p>
-            <TrackedLink
-              href={WHATSAPP_URL}
-              event="click_whatsapp"
-              location="preventivo"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 font-body font-semibold text-[#1f7e9a] hover:text-blu underline underline-offset-4 transition-colors"
-            >
-              <FaWhatsapp size={18} aria-hidden="true" />
-              Preferisci WhatsApp? Scrivici
-            </TrackedLink>
-          </div>
-
-          <div className="min-w-0 bg-white rounded-[20px] px-5 py-8 sm:px-10 sm:py-10 shadow-[0_8px_40px_rgba(26,63,111,0.12)]">
-            <SopralluogoForm />
-          </div>
-        </div>
-      </section>
-
-      {/* CONTATTI */}
-      <section id="contatti" className="max-w-6xl mx-auto px-5 sm:px-6 py-20 lg:py-24">
-        <h2 className={`${h2Class} mb-10`} style={h2Style}>
-          Parliamone.
-        </h2>
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-          <div className="bg-white rounded-2xl p-6 border border-celeste-light/60 shadow-[0_4px_20px_rgba(26,63,111,0.06)] flex gap-4">
-            <span className="w-11 h-11 rounded-xl bg-blu/10 text-blu flex items-center justify-center flex-shrink-0">
-              <Phone size={20} aria-hidden="true" />
-            </span>
+        <div className="max-w-6xl mx-auto px-5 sm:px-6 py-20 lg:py-24">
+          <div className="grid grid-cols-1 lg:grid-cols-[0.85fr_1.15fr] gap-10 lg:gap-14 items-start">
             <div className="min-w-0">
-              <strong className={contactLabelClass}>Telefono</strong>
-              <span className="flex flex-col gap-1">
-                {[PHONE_MAIN, PHONE_ALT].map((p) => (
-                  <TrackedLink key={p.href} href={p.href} event="click_phone" location="contatti" className={contactLinkClass}>
-                    {p.label}
-                  </TrackedLink>
-                ))}
-              </span>
-            </div>
-          </div>
-
-          <div className="bg-white rounded-2xl p-6 border border-celeste-light/60 shadow-[0_4px_20px_rgba(26,63,111,0.06)] flex gap-4">
-            <span className="w-11 h-11 rounded-xl bg-blu/10 text-blu flex items-center justify-center flex-shrink-0">
-              <FaWhatsapp size={20} aria-hidden="true" />
-            </span>
-            <div className="min-w-0">
-              <strong className={contactLabelClass}>WhatsApp</strong>
+              <p className={labelClass}>Sopralluogo gratuito</p>
+              <h2 className={`${h2Class} mb-5`} style={h2Style}>
+                Richiedi una valutazione per il tuo condominio.
+              </h2>
+              <p className="font-body text-[#44596e] leading-relaxed mb-6">
+                Sei amministratore, consigliere o condomino? Lasciaci i tuoi dati: organizziamo un sopralluogo senza impegno e ti prepariamo un preventivo chiaro, pronto da presentare in assemblea.
+              </p>
               <TrackedLink
                 href={WHATSAPP_URL}
                 event="click_whatsapp"
-                location="contatti"
+                location="preventivo"
                 target="_blank"
                 rel="noopener noreferrer"
-                className={contactLinkClass}
+                className="inline-flex items-center gap-2 font-body font-semibold text-[#1f7e9a] hover:text-blu underline underline-offset-4 transition-colors"
               >
-                Scrivici su WhatsApp
+                <FaWhatsapp size={18} aria-hidden="true" />
+                Preferisci WhatsApp? Scrivici
               </TrackedLink>
             </div>
-          </div>
 
-          <div className="bg-white rounded-2xl p-6 border border-celeste-light/60 shadow-[0_4px_20px_rgba(26,63,111,0.06)] flex gap-4">
-            <span className="w-11 h-11 rounded-xl bg-blu/10 text-blu flex items-center justify-center flex-shrink-0">
-              <Mail size={20} aria-hidden="true" />
-            </span>
-            <div className="min-w-0">
-              <strong className={contactLabelClass}>Email</strong>
-              <a href={`mailto:${EMAIL}`} className={`${contactLinkClass} break-all`}>
-                {EMAIL}
-              </a>
+            <div className="min-w-0 bg-white rounded-[20px] px-5 py-8 sm:px-10 sm:py-10 shadow-[0_8px_40px_rgba(26,63,111,0.12)]">
+              <SopralluogoForm />
             </div>
           </div>
 
-          <div className="bg-white rounded-2xl p-6 border border-celeste-light/60 shadow-[0_4px_20px_rgba(26,63,111,0.06)] flex gap-4">
-            <span className="w-11 h-11 rounded-xl bg-blu/10 text-blu flex items-center justify-center flex-shrink-0">
-              <MapPin size={20} aria-hidden="true" />
-            </span>
-            <div className="min-w-0">
-              <strong className={contactLabelClass}>Sede</strong>
-              <span className="font-body text-blu block">Via Sofia, 10 – Pomezia (RM)</span>
-              <span className="font-body text-sm text-[#5a6e82] block mt-1">
-                Operiamo a Roma Sud e nei quartieri vicini.
-              </span>
+          {/* CONTATTI (id usato dai sitelink degli annunci) */}
+          <div id="contatti" className="scroll-mt-4 mt-14 lg:mt-16">
+            <h3 className="font-heading text-blu leading-tight mb-6" style={{ fontSize: 'clamp(1.4rem, 3vw, 2rem)' }}>
+              O contattaci come preferisci.
+            </h3>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+              <div className="bg-white rounded-2xl p-6 border border-celeste-light/60 shadow-[0_4px_20px_rgba(26,63,111,0.06)] flex gap-4">
+                <span className="w-11 h-11 rounded-xl bg-blu/10 text-blu flex items-center justify-center flex-shrink-0">
+                  <Phone size={20} aria-hidden="true" />
+                </span>
+                <div className="min-w-0">
+                  <strong className={contactLabelClass}>Telefono</strong>
+                  <span className="flex flex-col gap-1">
+                    {[PHONE_MAIN, PHONE_ALT].map((p) => (
+                      <TrackedLink key={p.href} href={p.href} event="click_phone" location="contatti" className={contactLinkClass}>
+                        {p.label}
+                      </TrackedLink>
+                    ))}
+                  </span>
+                </div>
+              </div>
+
+              <div className="bg-white rounded-2xl p-6 border border-celeste-light/60 shadow-[0_4px_20px_rgba(26,63,111,0.06)] flex gap-4">
+                <span className="w-11 h-11 rounded-xl bg-blu/10 text-blu flex items-center justify-center flex-shrink-0">
+                  <FaWhatsapp size={20} aria-hidden="true" />
+                </span>
+                <div className="min-w-0">
+                  <strong className={contactLabelClass}>WhatsApp</strong>
+                  <TrackedLink
+                    href={WHATSAPP_URL}
+                    event="click_whatsapp"
+                    location="contatti"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={contactLinkClass}
+                  >
+                    Scrivici su WhatsApp
+                  </TrackedLink>
+                </div>
+              </div>
+
+              <div className="bg-white rounded-2xl p-6 border border-celeste-light/60 shadow-[0_4px_20px_rgba(26,63,111,0.06)] flex gap-4">
+                <span className="w-11 h-11 rounded-xl bg-blu/10 text-blu flex items-center justify-center flex-shrink-0">
+                  <Mail size={20} aria-hidden="true" />
+                </span>
+                <div className="min-w-0">
+                  <strong className={contactLabelClass}>Email</strong>
+                  <a href={`mailto:${EMAIL}`} className={`${contactLinkClass} break-all`}>
+                    {EMAIL}
+                  </a>
+                </div>
+              </div>
+
+              <div className="bg-white rounded-2xl p-6 border border-celeste-light/60 shadow-[0_4px_20px_rgba(26,63,111,0.06)] flex gap-4">
+                <span className="w-11 h-11 rounded-xl bg-blu/10 text-blu flex items-center justify-center flex-shrink-0">
+                  <MapPin size={20} aria-hidden="true" />
+                </span>
+                <div className="min-w-0">
+                  <strong className={contactLabelClass}>Sede</strong>
+                  <span className="font-body text-blu block">Via Sofia, 10 – Pomezia (RM)</span>
+                  <span className="font-body text-sm text-[#5a6e82] block mt-1">
+                    Operiamo a Roma Sud e nei quartieri vicini.
+                  </span>
+                </div>
+              </div>
             </div>
           </div>
         </div>
