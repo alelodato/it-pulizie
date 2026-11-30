@@ -307,7 +307,7 @@ export default function PulizieCondominialiRomaSud() {
           {/* CONTATTI (id usato dai sitelink degli annunci) */}
           <div id="contatti" className="scroll-mt-4 mt-14 lg:mt-16">
             <h3 className="font-heading text-blu leading-tight mb-6" style={{ fontSize: 'clamp(1.4rem, 3vw, 2rem)' }}>
-              O contattaci come preferisci.
+              Preferisci parlarci direttamente?
             </h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
               <div className="bg-white rounded-2xl p-6 border border-celeste-light/60 shadow-[0_4px_20px_rgba(26,63,111,0.06)] flex gap-4">
