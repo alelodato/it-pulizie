@@ -28,7 +28,7 @@ const EMAIL = 'itpulizie.info@gmail.com'
 const PAGE_URL = 'https://www.itpulizie.it/pulizie-condominiali-roma-sud'
 const PAGE_TITLE = 'Pulizie Condominiali a Roma Sud e dintorni | I.T. Pulizie'
 const PAGE_DESCRIPTION =
-  'Pulizie condominiali programmate a Roma Sud e nei quartieri limitrofi. Personale fisso, referente diretto, canone mensile chiaro. Sopralluogo gratuito.'
+  'Pulizie condominiali programmate a Roma Sud, Ostia e Pomezia. Personale fisso, referente diretto, canone mensile chiaro. Sopralluogo gratuito.'
 
 export const metadata = {
   title: { absolute: PAGE_TITLE },
@@ -118,7 +118,7 @@ export default function PulizieCondominialiRomaSud() {
               Servizi programmati con personale fisso, referente diretto e un piano costruito sulle esigenze del tuo condominio.
             </p>
             <p className="font-body font-semibold text-blu text-base leading-relaxed max-w-xl mb-8">
-              Operiamo a Roma Sud e nei quartieri limitrofi.
+              Operiamo da Roma Sud fino a Ostia e Pomezia.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 mb-8">
@@ -156,7 +156,7 @@ export default function PulizieCondominialiRomaSud() {
                 Zone servite
               </span>
               <p className="font-body text-sm text-blu leading-relaxed">
-                Roma Sud e quartieri limitrofi, tra cui EUR, Laurentina, Torrino, Mostacciano, Spinaceto e Tor de&apos; Cenci.
+                Da Roma Sud al litorale, tra cui EUR, Laurentina, Torrino, Mostacciano, Spinaceto, Tor de&apos; Cenci, Trigoria, Acilia, Casal Palocco, Infernetto, Ostia e Pomezia.
                 Non vedi la tua zona? Scrivici: valutiamo ogni condominio.
               </p>
             </div>
@@ -365,7 +365,7 @@ export default function PulizieCondominialiRomaSud() {
                   <strong className={contactLabelClass}>Sede</strong>
                   <span className="font-body text-blu block">Via Sofia, 10 – Pomezia (RM)</span>
                   <span className="font-body text-sm text-[#5a6e82] block mt-1">
-                    Operiamo a Roma Sud e nei quartieri vicini.
+                    Operiamo in tutta Roma Sud, sul litorale e a Pomezia.
                   </span>
                 </div>
               </div>
