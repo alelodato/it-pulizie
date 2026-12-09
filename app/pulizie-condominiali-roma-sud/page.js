@@ -156,7 +156,7 @@ export default function PulizieCondominialiRomaSud() {
                 Zone servite
               </span>
               <p className="font-body text-sm text-blu leading-relaxed">
-                Da Roma Sud al litorale, tra cui EUR, Laurentina, Torrino, Mostacciano, Spinaceto, Tor de&apos; Cenci, Trigoria, Acilia, Casal Palocco, Infernetto, Ostia e Pomezia.
+                Da Roma Sud al litorale, tra cui EUR, Laurentina, Torrino, Mostacciano, Spinaceto, Tor de&apos; Cenci, Trigoria, Acilia, Casal Palocco, Infernetto, Ostia, Pomezia e Torvaianica.
                 Non vedi la tua zona? Scrivici: valutiamo ogni condominio.
               </p>
             </div>
