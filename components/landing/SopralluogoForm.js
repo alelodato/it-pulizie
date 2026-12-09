@@ -8,6 +8,19 @@ const ATTRIBUTION_PARAMS = ['gclid', 'utm_source', 'utm_medium', 'utm_campaign',
 
 const ROLES = ['Amministratore', 'Consigliere', 'Condomino', 'Altro']
 
+const BASE_SUBJECT = 'Nuova richiesta sopralluogo – Condomini Roma Sud'
+
+// Oggetto della mail: se l'URL contiene utm_campaign (es. zona-ostia, aggiunto dagli
+// annunci per zona) lo mostra tra parentesi quadre; altrimenti resta quello di sempre.
+// A capo e caratteri di controllo vengono tolti per non alterare l'oggetto.
+function buildSubject(attribution) {
+  const campaign = String(attribution.utm_campaign || '')
+    .replace(/[\u0000-\u001f\u007f]+/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim()
+  return campaign ? `${BASE_SUBJECT} [${campaign}]` : BASE_SUBJECT
+}
+
 const inputClass =
   'border border-celeste-light rounded-xl px-4 py-3 text-sm text-blu bg-site-white focus:outline-none focus:border-celeste transition-colors font-body w-full'
 const labelClass =
@@ -43,7 +56,7 @@ export default function SopralluogoForm() {
 
     const payload = {
       access_key: process.env.NEXT_PUBLIC_WEB3FORMS_KEY,
-      subject: 'Nuova richiesta sopralluogo – Condomini Roma Sud',
+      subject: buildSubject(attribution),
       from_name: 'Landing Google Ads – I.T. Pulizie',
       pagina: 'pulizie-condominiali-roma-sud',
       nome: data.get('nome'),
