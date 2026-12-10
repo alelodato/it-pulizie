@@ -58,6 +58,10 @@ const photos = [
     'DSC06153.webp',
     'DSC06149.webp',
     'DSC06147.webp',
+    'DSC06141.webp',
+    'DSC06135.webp',
+    'DSC06133.webp',
+    'DSC06131.webp',
 ]
 
 export default function Gallery() {
