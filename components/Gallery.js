@@ -42,6 +42,22 @@ const photos = [
     'DSC06217.webp',
     'DSC06206.webp',
     'DSC06196.webp',
+    'DSC06191.webp',
+    'DSC06184.webp',
+    'DSC06183.webp',
+    'DSC06179.webp',
+    'DSC06176.webp',
+    'DSC06173.webp',
+    'DSC06171.webp',
+    'DSC06170.webp',
+    'DSC06168.webp',
+    'DSC06166.webp',
+    'DSC06163.webp',
+    'DSC06160.webp',
+    'DSC06156.webp',
+    'DSC06153.webp',
+    'DSC06149.webp',
+    'DSC06147.webp',
 ]
 
 export default function Gallery() {
